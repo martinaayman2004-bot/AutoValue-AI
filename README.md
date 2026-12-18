@@ -181,3 +181,11 @@ http://localhost:8501
 Martina Ayman
 
 Individual Final Project – Route AI/ML Course
+
+## Live Demo
+
+AutoValue AI is deployed on Streamlit Community Cloud and is publicly accessible.
+
+**Live Application:** [Launch AutoValue AI](https://autovalue-ai-car-price.streamlit.app/)
+
+The application allows users to predict used car prices, explore dataset visualizations, review model performance, and download prediction reports without installing any software.
