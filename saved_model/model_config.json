@@ -1,0 +1,46 @@
+{
+    "project_name": "AutoValue AI",
+    "model_name": "Baseline XGBoost",
+    "currency": "INR",
+    "reference_year": 2020,
+    "features": [
+        "km_driven",
+        "fuel",
+        "seller_type",
+        "transmission",
+        "owner",
+        "mileage",
+        "engine",
+        "max_power",
+        "seats",
+        "brand",
+        "mileage_unit",
+        "car_model",
+        "car_age"
+    ],
+    "numerical_features": [
+        "km_driven",
+        "mileage",
+        "engine",
+        "max_power",
+        "seats",
+        "car_age"
+    ],
+    "categorical_features": [
+        "fuel",
+        "seller_type",
+        "transmission",
+        "owner",
+        "brand",
+        "mileage_unit",
+        "car_model"
+    ],
+    "min_year": 1983,
+    "max_year": 2020,
+    "test_metrics": {
+        "MAE": 69120.1953125,
+        "MSE": 20182089728.0,
+        "RMSE": 142063.68194580908,
+        "R2 Score": 0.9079794883728027
+    }
+}

@@ -1,0 +1,14 @@
+Original Feature,Importance
+car_model,0.3637494
+brand,0.2959729
+max_power,0.1939862
+car_age,0.040910084
+fuel,0.029443122
+engine,0.018671915
+transmission,0.018326113
+owner,0.015244596
+seats,0.0134286005
+mileage,0.0041446006
+seller_type,0.0036593922
+km_driven,0.002463089
+mileage_unit,0.0
